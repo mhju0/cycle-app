@@ -1,6 +1,9 @@
 # cycle-app
 Public support and privacy pages for the Cycle iOS app (source app: the local `period-tracker` repo). Hand-written HTML and one stylesheet; no build step.
 
+Execution: CLOUD-OK
+UI checks in the cloud: headless Playwright against a dev server inside the VM, or the PR preview URL; never the owner's Chrome.
+
 ## Layout
 - `index.html`: support page (backup, restore, prediction limits)
 - `privacy.html`: privacy policy
